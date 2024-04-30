@@ -6,4 +6,4 @@ https://glionox.itch.io/forest-biome-environment-set
 
 Having chosen assets, I began setting up my scenes:
 
-https://i.pinimg.com/736x/22/fb/99/22fb99a2b21f1eab201f9adffba42834.jpg
+![](https://i.pinimg.com/736x/22/fb/99/22fb99a2b21f1eab201f9adffba42834.jpg)
